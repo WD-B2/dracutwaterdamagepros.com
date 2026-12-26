@@ -268,3 +268,12 @@ main p+p{margin-top:14px}
 
 .postfig{margin:22px 0 28px}.postfig img{display:block;width:100%;height:auto;border-radius:12px;aspect-ratio:16/9;object-fit:cover}
 .nbblock{margin-top:28px}.nbblock h3{margin-bottom:8px}
+
+/* local resources */
+.resbox{margin:28px 0}
+.resbox .resgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0 6px}
+.resbox .res{border:1px solid rgba(127,127,127,.28);border-radius:12px;padding:14px 16px;background:rgba(127,127,127,.06)}
+.resbox .res h3{font-size:1.02rem;margin:0 0 4px}
+.resbox .res p{font-size:.95rem;line-height:1.55;margin:0}
+.resbox .resnote{font-size:.9rem;opacity:.85}
+@media(max-width:768px){.resbox .resgrid{grid-template-columns:1fr}}
